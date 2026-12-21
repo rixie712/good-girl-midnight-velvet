@@ -1,12 +1,13 @@
-"""Good Girl inspired kitchen perfumery recipe, revised after Gemini review.
+"""Good Girl inspired kitchen perfumery recipe, Astra-reviewed.
 
-Gemini's structure was sound, so the grams were rebalanced to a
-100 g batch a beginner can weigh, with curing and patch test kept."""
+Astra said the recipe was complete but needed disciplined
+formatting so method and safety survive a crowded field. The
+100 g batch and every ingredient amount stay as weighed."""
 
 import os
 
 LINE = (
-    "Midnight Velvet (inspired-by, 100 g): bitter almond oil 3 g, coffee CO2 5 g, tuberose absolute 9 g, jasmine sambac absolute 8 g, tonka bean absolute 7 g, cacao absolute 10 g, vanilla oleoresin 6 g, perfumer's alcohol 52 g. Warm the absolutes in a water bath until pourable, add almond and coffee, then alcohol; stir with glass, never metal. Seal in amber glass, macerate 4 weeks in a dark cupboard, shaking daily the first week. Cure 2 more weeks undisturbed, then strain through a coffee filter. Patch-test one drop on the inner elbow for 24 hours before wearing; keep away from flame and broken skin."
+    "Midnight Velvet, 100 g: combine 52 g perfumer's alcohol with 3 g bitter-almond oil, 5 g coffee CO2, 9 g tuberose, 8 g jasmine sambac, 7 g tonka, 10 g cacao, and 6 g vanilla oleoresin; warm only the absolutes in a water bath until fluid, mix in glass, seal in amber glass, macerate 4 weeks in darkness (shake daily for week 1), rest 2 more weeks, filter, and patch-test one drop for 24 hours; flammable, external use only, never on broken skin."
 )
 
 
