@@ -1,4 +1,4 @@
-"""Good Girl inspired kitchen perfumery recipe, first draft after Gemini review.
+"""Good Girl inspired kitchen perfumery recipe, revised after Gemini review.
 
 Gemini's structure was sound, so the grams were rebalanced to a
 100 g batch a beginner can weigh, with curing and patch test kept."""
